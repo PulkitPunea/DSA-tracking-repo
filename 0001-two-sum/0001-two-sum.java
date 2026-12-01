@@ -1,16 +1,23 @@
 class Solution {
-    public int[] twoSum(int[] numbers, int target) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        int x = 0, y = 0;
-        
-        for(int i = 0; i < numbers.length; i++){
-            if(!map.containsKey(target-numbers[i])){
-                map.put(numbers[i], i);
-                continue;
+    public int[] twoSum(int[] nums, int target) {
+        // Stores each visited number and its index: <number, index>
+        Map<Integer, Integer> seen = new HashMap<>();
+
+        for (int i = 0; i < nums.length; i++) {
+            int complement = target - nums[i];
+
+            // Check if the required complement has already been seen
+            Integer complementIndex = seen.get(complement);
+            if (complementIndex != null) {
+                // Return immediately once the valid pair is found
+                return new int[] { complementIndex, i };
             }
-            x = i;
-            y = map.get(target - numbers[i]);
+
+            // Record the current number and its index for future lookups
+            seen.put(nums[i], i);
         }
-        return new int[] {y, x}; 
+
+        // Fallback (problem guarantees exactly one solution)
+        return new int[] {};
     }
 }
