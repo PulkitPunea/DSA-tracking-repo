@@ -63,6 +63,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0125-valid-palindrome) |
 ## Sliding Window
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0016-3sum-closest](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0977-squares-of-a-sorted-array) |
