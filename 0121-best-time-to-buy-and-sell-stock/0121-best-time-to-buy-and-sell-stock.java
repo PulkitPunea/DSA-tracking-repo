@@ -1,28 +1,22 @@
 class Solution {
     public int maxProfit(int[] prices) {
-        
-        int curMax = 0, globalMax = 0;
-        int l = 0, r = 1;
-        
-        //Check if Array is empty or not.
-        if(prices == null || prices.length == 0){
-            System.out.println("Array is empty");
+        if (prices == null || prices.length == 0) {
             return 0;
         }
 
-        for(int i = 0; i < prices.length-1; i++){
-            
-            if(prices[l] > prices[r]){
-                l=r;
-                r++;
-            }else{
-                curMax = prices[r] - prices[l];
-                if(curMax > globalMax){
-                    globalMax = curMax;
-                }
-                r++;
-            }    
+        int minPrice = prices[0];
+        int maxProfit = 0;
+
+        for (int i = 1; i < prices.length; i++) {
+            int profit = prices[i] - minPrice;
+            if (profit > maxProfit) {
+                maxProfit = profit;
+            }
+            if (prices[i] < minPrice) {
+                minPrice = prices[i];
+            }
         }
-        return globalMax;
+
+        return maxProfit;
     }
 }
