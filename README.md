@@ -24,6 +24,7 @@
 | [0238-product-of-array-except-self](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0977-squares-of-a-sorted-array) |
 | [1470-shuffle-the-array](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/1929-concatenation-of-array) |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/PulkitPunea/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 ## Divide and Conquer
 |  |
 | ------- |
